@@ -3,7 +3,7 @@
   "latest": true,
   "test_amd64": true,
   "test_arm64": true,
-  "test_url": "http://localhost:8080",
+  "test_url": "http://localhost:8080/api/health",
   "upstream_image": "ghcr.io/hotio/base",
   "upstream_tag": "alpinevpn",
   "upstream_tag_sha": "alpinevpn-a1b8a77",
